@@ -66,23 +66,25 @@ print('PASS')
 
 | Case | Scenario | Expected | Result |
 |------|----------|----------|--------|
-| TC-1 | generate_run_id() called twice | Returns two different non-empty strings | |
-| TC-2 | write_run_log_entry then update_run_log_status | log file has exactly 2 lines; first is STARTED, second is COMPLETED with same run_id | |
-| TC-3 | write_run_log_entry on non-existent logs dir | Directory is created; write succeeds | |
-| TC-4 | update_run_log_status with error string | Second log line contains error field with the provided string | |
+| TC-1 | generate_run_id() called twice | Returns two different non-empty strings | PASS |
+| TC-2 | write_run_log_entry then update_run_log_status | log file has exactly 2 lines; first is STARTED, second is COMPLETED with same run_id | PASS |
+| TC-3 | write_run_log_entry on non-existent logs dir | Directory is created; write succeeds | PASS |
+| TC-4 | update_run_log_status with error string | Second log line contains error field with the provided string | PASS |
 
 ### CC Challenge Output
 
-*(Gaps identified and disposition — testable gaps added as test cases and run; out-of-scope gaps recorded with one-line reason)*
+No gaps identified. Functions are pure I/O utilities with no branching beyond documented behaviour. No additional test cases warranted.
 
 ### BCE Impact
 
+None. This task introduces run ID generation and log writing only. No data layer logic.
+
 ### Verdict
 
-- [ ] All test cases passed (including any CC Challenge additions)
-- [ ] CC Challenge output recorded
-- [ ] BCE Impact recorded
-- [ ] Committed: `1.2 — Logging & Run ID Utility: <one-line summary>`
+- [x] All test cases passed (including any CC Challenge additions)
+- [x] CC Challenge output recorded
+- [x] BCE Impact recorded
+- [ ] Committed: `[S1.2] — Logging & Run ID Utility: <pending commit hash>`
 
 ---
 
