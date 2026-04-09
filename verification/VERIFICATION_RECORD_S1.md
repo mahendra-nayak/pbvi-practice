@@ -191,4 +191,4 @@ None. Cleanup utility is infrastructure only — implements INV-24 startup clean
 - [x] All test cases passed (including any CC Challenge additions)
 - [x] CC Challenge output recorded
 - [x] BCE Impact recorded
-- [ ] Committed: `[S1.4] — Temp File Cleanup Utility: <pending commit hash>`
+- [x] Committed: `e17a38f` — `[S1.4] — Temp File Cleanup Utility: implement cleanup_temp_dir and assert_no_temp_artifacts`
