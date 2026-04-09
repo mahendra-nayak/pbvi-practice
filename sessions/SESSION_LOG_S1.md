@@ -15,8 +15,8 @@
 |---------|-----------|--------|--------|
 | 1.1 | Repository Structure & Docker Environment | Complete | `90e7681` |
 | 1.2 | Logging & Run ID Utility | Complete | `c4bd047` |
-| 1.3 | Process Lock Utility | Complete | `pending` |
-| 1.4 | Temp File Cleanup Utility | Pending | — |
+| 1.3 | Process Lock Utility | Complete | `f34bdb6` |
+| 1.4 | Temp File Cleanup Utility | Complete | `pending` |
 
 ---
 

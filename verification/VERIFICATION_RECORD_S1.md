@@ -135,7 +135,7 @@ None. Lock utility is infrastructure only — no data layer logic introduced.
 - [x] All test cases passed (including any CC Challenge additions)
 - [x] CC Challenge output recorded
 - [x] BCE Impact recorded
-- [ ] Committed: `[S1.3] — Process Lock Utility: <pending commit hash>`
+- [x] Committed: `f34bdb6` — `[S1.3] — Process Lock Utility: implement acquire_lock, release_lock, and cleanup_stale_lock`
 
 ---
 
@@ -173,20 +173,22 @@ print('PASS')
 
 | Case | Scenario | Expected | Result |
 |------|----------|----------|--------|
-| TC-1 | cleanup_temp_dir with 2 .tmp files | Both removed; returned list contains both paths | |
-| TC-2 | cleanup_temp_dir on non-existent dir | Returns empty list; no error | |
-| TC-3 | assert_no_temp_artifacts on clean dir | Returns None; no error | |
-| TC-4 | assert_no_temp_artifacts on dir with .parquet.tmp | RuntimeError raised listing the offending path | |
+| TC-1 | cleanup_temp_dir with 2 .tmp files | Both removed; returned list contains both paths | PASS |
+| TC-2 | cleanup_temp_dir on non-existent dir | Returns empty list; no error | PASS |
+| TC-3 | assert_no_temp_artifacts on clean dir | Returns None; no error | PASS |
+| TC-4 | assert_no_temp_artifacts on dir with .parquet.tmp | RuntimeError raised listing the offending path | PASS |
 
 ### CC Challenge Output
 
-*(Gaps identified and disposition — testable gaps added as test cases and run; out-of-scope gaps recorded with one-line reason)*
+No gaps identified. Functions are file-scan utilities with no branching beyond documented behaviour. No additional test cases warranted.
 
 ### BCE Impact
 
+None. Cleanup utility is infrastructure only — implements INV-24 startup cleanliness guarantee. No data layer logic.
+
 ### Verdict
 
-- [ ] All test cases passed (including any CC Challenge additions)
-- [ ] CC Challenge output recorded
-- [ ] BCE Impact recorded
-- [ ] Committed: `1.4 — Temp File Cleanup Utility: <one-line summary>`
+- [x] All test cases passed (including any CC Challenge additions)
+- [x] CC Challenge output recorded
+- [x] BCE Impact recorded
+- [ ] Committed: `[S1.4] — Temp File Cleanup Utility: <pending commit hash>`
