@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.pytest_cache
+data/bronze/*
+data/silver/*
+data/gold/*
+data/quarantine/*
+data/temp/*
+logs/*
+*.lock
