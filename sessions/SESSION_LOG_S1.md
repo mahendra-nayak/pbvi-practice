@@ -1,0 +1,68 @@
+# SESSION_LOG_S1.md
+
+**Project:** Credit Card Transaction Data Pipeline
+**Session:** 1 — Project Scaffold & Infrastructure
+**Branch:** `session/s1_scaffold-infra`
+**Execution Mode:** Manual
+**Started at:** 2026-04-09
+**Completed at:** In progress — Task 1.1 complete; Tasks 1.2–1.4 pending
+
+---
+
+## Task Summary
+
+| Task ID | Task Name | Status | Commit |
+|---------|-----------|--------|--------|
+| 1.1 | Repository Structure & Docker Environment | Complete | `90e7681` |
+| 1.2 | Logging & Run ID Utility | Pending | — |
+| 1.3 | Process Lock Utility | Pending | — |
+| 1.4 | Temp File Cleanup Utility | Pending | — |
+
+---
+
+## Session Integration Check
+
+```bash
+docker compose run --rm pipeline python -m pytest tests/ -v
+```
+
+Result:
+
+---
+
+## Decision Log
+
+*Record any decisions made during this session that are not covered by Claude.md or EXECUTION_PLAN.md.*
+
+| Task ID | Decision | Rationale |
+|---------|----------|-----------|
+| | | |
+
+---
+
+## Deviations
+
+*Record any deviation from the task prompts or expected outputs.*
+
+| Task ID | Deviation | Impact |
+|---------|-----------|--------|
+| | | |
+
+---
+
+## Resumed Sessions
+
+| Resumed at | Resumed from | Blocking issue resolution |
+|------------|--------------|--------------------------|
+| | | |
+
+---
+
+## Session Completion Sign-Off
+
+- [ ] All tasks completed and committed
+- [ ] Session integration check passed
+- [ ] PR raised: `session/s1_scaffold-infra` → `main`
+
+**Engineer sign-off:**
+**Date:**
